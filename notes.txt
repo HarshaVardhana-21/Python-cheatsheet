@@ -1,0 +1,17 @@
+Install python version(any)
+    >>> Example(3.12)
+
+Lists all python versions installed
+    >>> CMD - py -0
+
+Create a virtual evnironment for dedicated version
+    >>> py -3.12 -m venv {name_version}
+
+Activate virtual evnironment
+    >>> {name_version}\Scripts\activate
+
+Install requirement file
+    >>> pip install -r requirement_file
+
+Run the project
+    >>> python {fileName}.py
